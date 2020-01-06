@@ -7,7 +7,7 @@
 * https://dominhhai.github.io/vi/2017/09/matrix-op/
 * https://www.data-blogger.com/2017/11/15/python-matplotlib-pyplot-a-perfect-combination/
 ## Machine Learning & Deep Learning
-### KMeans
+### KMeans algorithm 
 * https://dominhhai.github.io/vi/2018/02/ml-kmeans/
 * https://github.com/dominhhai/mldl/blob/master/code/k-means/k-means-sklearn.ipynb
 * http://blog.mathieu.guillame-bert.com/category/machine-learning/
