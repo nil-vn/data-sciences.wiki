@@ -10,6 +10,7 @@
 ### KMeans
 * https://dominhhai.github.io/vi/2018/02/ml-kmeans/
 * https://github.com/dominhhai/mldl/blob/master/code/k-means/k-means-sklearn.ipynb
+* http://blog.mathieu.guillame-bert.com/category/machine-learning/
 * http://bis.net.vn/forums/t/374.aspx
 ## References
 * https://jakevdp.github.io/PythonDataScienceHandbook/index.html
