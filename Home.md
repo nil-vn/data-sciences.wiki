@@ -14,3 +14,4 @@
 * http://bis.net.vn/forums/t/374.aspx
 ## References
 * https://jakevdp.github.io/PythonDataScienceHandbook/index.html
+* https://github.com/tiepvupsu/tiepvupsu.github.io/blob/master/ML_math.pdf
