@@ -6,5 +6,10 @@
 * https://nbviewer.jupyter.org/github/ongxuanhong/data-science-mini-course/blob/master/01_python/02_numpy.ipynb
 * https://dominhhai.github.io/vi/2017/09/matrix-op/
 * https://www.data-blogger.com/2017/11/15/python-matplotlib-pyplot-a-perfect-combination/
+## Machine Learning & Deep Learning
+# KMeans
+* https://dominhhai.github.io/vi/2018/02/ml-kmeans/
+* https://github.com/dominhhai/mldl/blob/master/code/k-means/k-means-sklearn.ipynb
+* http://bis.net.vn/forums/t/374.aspx
 ## References
 * https://jakevdp.github.io/PythonDataScienceHandbook/index.html
